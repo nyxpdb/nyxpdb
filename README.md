@@ -1,78 +1,59 @@
 # Júlio César
 
-Software Developer focused on backend, cloud and security. Experience with web APIs, frontend applications, databases, containerized environments, networks, cybersecurity and reverse engineering.
+**Software Developer · Backend · Cloud · Security**
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jùlio-césar-413934329)
+[![Gmail](https://img.shields.io/badge/-Gmail-000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:juliocesarsilva171083@gmail.com)
+[![GitHub](https://img.shields.io/badge/-GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SEU-USUARIO)
 
 ---
 
 ## About
 
-- Backend development with Java (Spring Boot) and Node.js  
-- Frontend development with React, TypeScript and Tailwind CSS  
-- Experience with SQL and NoSQL databases and RESTful APIs  
-- Interest in networks, cybersecurity and reverse engineering  
+Software Developer with experience in web APIs, databases, containerized environments, networks, cybersecurity and reverse engineering. Focused on writing clean, secure and scalable code.
 
 ---
 
 ## Tech Stack
 
-### Languages
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="C" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="C++" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="C#" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="Python" />
-</p>
+**Languages**
 
-### Backend
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="Spring Boot" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="Node.js" />
-</p>
+<img src="https://skillicons.dev/icons?i=java,c,cpp,cs,js,ts,python&theme=dark" />
 
-### Frontend
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="CSS3" />
-  <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="Tailwind CSS" />
-</p>
+**Backend & Frontend**
 
-### Databases
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="MongoDB" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="MySQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="PostgreSQL" />
-</p>
+<img src="https://skillicons.dev/icons?i=spring,nodejs,react,html,css,tailwind&theme=dark" />
 
-### Cloud & DevOps
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="Azure" />
-  <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="AWS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="Git" />
-</p>
+**Databases**
 
-### Operating Systems
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="Linux" />
-  <img src="https://www.vectorlogo.zone/logos/archlinux/archlinux-icon.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="Arch Linux" />
-  <img src="https://www.vectorlogo.zone/logos/debian/debian-icon.svg" height="40" style="margin-right: 10px; margin-bottom: 10px;" alt="Debian" />
-</p>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres&theme=dark" />
+
+**Cloud & DevOps**
+
+<img src="https://skillicons.dev/icons?i=azure,aws,docker,git&theme=dark" />
+
+**Operating Systems**
+
+<img src="https://skillicons.dev/icons?i=linux,debian,arch&theme=dark" />
 
 ---
 
 ## Projects
 
-- **SYNC** – Final graduation project (ADS – SENAI). I was the lead front-end developer.  
-  Live: https://sync-front-end-brown.vercel.app
+**SYNC**  
+Final graduation project (ADS – SENAI)  
+Lead Front-End Developer
+
+[![Live Demo](https://img.shields.io/badge/-Live_Demo-000?style=for-the-badge&logo=vercel&logoColor=white)](https://sync-front-end-brown.vercel.app)
 
 ---
 
-## Contact
+## GitHub Stats
 
-- **Email:** juliocesarsilva171083@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/jùlio-césar-413934329
-- **Portfolio / GitHub Pages:** https://sync-front-end-brown.vercel.app
+<img src="https://github-readme-stats.vercel.app/api?username=nyxpdb&show_icons=true&theme=dark&hide_border=true&bg_color=000&title_color=fff&icon_color=fff&text_color=fff" height="150" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nyxpdb&layout=compact&theme=dark&hide_border=true&bg_color=000&title_color=fff&text_color=fff" height="150" />
+
+---
+
+*Open to opportunities and collaborations*
