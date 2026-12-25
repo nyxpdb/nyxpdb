@@ -1,3 +1,10 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="pet/pet-dark.svg">
+  <img alt="pixel art cat: hi, I am Júlio" src="pet/pet-light.svg" width="420">
+</picture>
+
+**building lately:** [b3-factor-investing](https://github.com/nyxpdb/b3-factor-investing), [simpro-2.0](https://github.com/nyxpdb/simpro-2.0)
+
 # Júlio César
 
 **Software Developer · Backend · Cloud · Security**
