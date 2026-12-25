@@ -3,11 +3,9 @@
   <img alt="pixel art cat: hi, I am Júlio" src="pet/pet-light.svg" width="420">
 </picture>
 
-**building lately:** [b3-factor-investing](https://github.com/nyxpdb/b3-factor-investing), [simpro-2.0](https://github.com/nyxpdb/simpro-2.0)
-
 # Júlio César
 
-**Software Developer · Backend · Cloud · Security**
+**Software Developer · Backend**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/jùlio-césar-413934329)
 [![Gmail](https://img.shields.io/badge/Gmail-000?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:juliocesarsilva171083@gmail.com)
@@ -16,69 +14,30 @@
 
 ## About
 
-Software Developer focused on **backend development**, **cloud-native systems** and **secure architectures**.
-Experience with APIs, databases, containers, DevOps pipelines and Linux environments, always prioritizing **clean, scalable and secure code**.
-
----
-
-## Tech Stack
-
-### Languages
-
-<img src="https://skillicons.dev/icons?i=java,c,cpp,cs,js,ts,python&theme=dark" />
-
-### Backend & Frontend
-
-<img src="https://skillicons.dev/icons?i=spring,nodejs,react,html,css,tailwind&theme=dark" />
-
-### Databases & Cache
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis&theme=dark" />
-
-### Cloud & DevOps
-
-<img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,terraform,githubactions,jenkins&theme=dark" />
-
-### Messaging & Streaming
-
-<img src="https://skillicons.dev/icons?i=rabbitmq,kafka&theme=dark" />
-
-### Testing
-
-<img src="https://skillicons.dev/icons?i=jest,cypress&theme=dark" />
-
-### Monitoring & Observability
-
-<img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch&theme=dark" />
-
----
-
-## Security & OS
-
-<img src="https://skillicons.dev/icons?i=linux,debian,arch,kali&theme=dark" />
-
----
-
-## IDEs & Editors
-
-<img src="https://skillicons.dev/icons?i=vscode,visualstudio,idea,pycharm,eclipse,neovim&theme=dark" />
-
----
-
-## API & Tooling
-
-<img src="https://skillicons.dev/icons?i=postman,git,bash,powershell,vim&theme=dark" />
+Developer focused on **backend**, working with Python and Java. I completed the technical program in Systems Analysis and Development at SENAI.
 
 ---
 
 ## Projects
 
+### B3 Factor Investing
+
+A Python pipeline that screens and ranks Ibovespa stocks by P/E and ROE, groups risk profiles with K-Means, classifies news headlines with FinBERT and shows the results in a Streamlit dashboard.
+
+[Repository](https://github.com/nyxpdb/b3-factor-investing)
+
 ### SYNC
 
-Final Graduation Project (ADS – SENAI)
+Final graduation project (SENAI): a web system for managing machines and their maintenance, with stock, alerts and reports. Built with React, TypeScript and Recharts.
 **Role:** Lead Front-End Developer
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-000?style=for-the-badge\&logo=vercel\&logoColor=white)](https://sync-front-end-brown.vercel.app)
+[Live demo](https://sync-front-end-brown.vercel.app)
+
+---
+
+## Tech Stack
+
+<img src="https://skillicons.dev/icons?i=python,java,spring,js,ts,react,nodejs,postgres,sqlite,git&theme=dark" alt="Python, Java, Spring, JavaScript, TypeScript, React, Node.js, PostgreSQL, SQLite, Git" />
 
 ---
 
